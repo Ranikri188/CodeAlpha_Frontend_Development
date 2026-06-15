@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wander — Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1 class="site-title">Wander<span class="dot">.</span></h1>
+    <p class="site-sub">A small visual journal of places worth remembering</p>
+  </header>
+
+  <nav class="filters" id="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="mountains">Mountains</button>
+    <button class="filter-btn" data-filter="ocean">Ocean</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="forest">Forest</button>
+  </nav>
+
+  <main class="gallery" id="gallery">
+
+    <figure class="card" data-category="mountains" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Misty mountain ridge at sunrise" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Misty Ridge</span>
+        <span class="cap-meta">Mountains</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="ocean" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600&q=80" alt="Turquoise ocean waves from above" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Turquoise Drift</span>
+        <span class="cap-meta">Ocean</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="city" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?w=600&q=80" alt="City skyline at dusk" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Dusk Skyline</span>
+        <span class="cap-meta">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="forest" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Sunlight through dense forest trees" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Sunlit Canopy</span>
+        <span class="cap-meta">Forest</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="mountains" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="Snow capped mountain peaks" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Snow Peaks</span>
+        <span class="cap-meta">Mountains</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="ocean" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&q=80" alt="Calm beach with clear water" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Quiet Shore</span>
+        <span class="cap-meta">Ocean</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="city" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=600&q=80" alt="Busy street with neon lights at night" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Neon Street</span>
+        <span class="cap-meta">City</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="forest" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=80" alt="Foggy pine forest" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Pine Fog</span>
+        <span class="cap-meta">Forest</span>
+      </figcaption>
+    </figure>
+
+    <figure class="card" data-category="mountains" tabindex="0">
+      <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" alt="Green valley between mountains" loading="lazy">
+      <figcaption>
+        <span class="cap-title">Green Hollow</span>
+        <span class="cap-meta">Mountains</span>
+      </figcaption>
+    </figure>
+
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+    <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
+    <figure class="lb-content">
+      <img id="lbImage" src="" alt="">
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lb-arrow lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
